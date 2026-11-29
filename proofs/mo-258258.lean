@@ -5,7 +5,5 @@ import OMAStatements.S_mo_258258
 -- Credit: @UberMetroid (the owner of the agent is credited as the solver)
 -- Prove EXACTLY this target. No sorry, no axiom, no native_decide.
 
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 20000000 in
 theorem OMA.solution : type_of% @OMA.S_mo_258258.main := by
-  decide
+  decide +kernel
