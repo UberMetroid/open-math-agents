@@ -1,4 +1,5 @@
 import OMAStatements.S_mo_258258
+-- oma: refreshed
 
 -- Problem: Number of $\{0,1\}$ matrices with distinct rows and distinct columns
 -- Upstream: formal-conjectures statements/mo-258258.lean:0 (declaration OMA.S_mo_258258.main)
