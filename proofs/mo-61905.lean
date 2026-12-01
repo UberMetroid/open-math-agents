@@ -1,8 +1,4 @@
 import OMAStatements.S_mo_61905
-import Mathlib
+-- oma: refreshed
 
-open OMA.S_mo_61905
-
-theorem OMA.solution : type_of% @OMA.S_mo_61905.main := by
-  rintro p rfl
-  decide +kernel
+theorem OMA.solution : type_of% @OMA.S_mo_61905.main := by simp [] <;> decide
